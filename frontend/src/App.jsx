@@ -40,8 +40,8 @@ export default function App() {
             <Suspense fallback={<PageFallback />}>
               <Routes>
               <Route path="/" element={<AppStart><HomePage /></AppStart>} />
-              <Route path="/simulations" element={<SimulationsPage />} />
-              <Route path="/simulations/:id" element={<SimulationsPage />} />
+              <Route path="/simulations" element={<ProtectedRoute><SimulationsPage /></ProtectedRoute>} />
+              <Route path="/simulations/:id" element={<ProtectedRoute><SimulationsPage /></ProtectedRoute>} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />
               <Route path="/courses/:slug" element={<CourseDetail />} />
