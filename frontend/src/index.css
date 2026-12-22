@@ -1245,3 +1245,16 @@ button.drop-slot { color: var(--clr-heading); cursor: pointer; padding: 0 0.75re
 .enr-until { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.8rem; font-weight: 600; color: var(--clr-heading); flex: 1; min-width: 170px; }
 .enr-foot .btn { white-space: nowrap; }
 .enr-hint { font-size: 0.76rem; color: var(--clr-muted); margin: 0.6rem 0 0; }
+
+/* ═══════════════════════════════════════════════
+   SIMULATIONS
+═══════════════════════════════════════════════ */
+.sim-card { display: block; text-decoration: none; }
+.sim-card .badge { margin-bottom: 0.6rem; }
+.sim-card h4 { margin-bottom: 0.4rem; }
+.sim-card-open { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 1rem; color: var(--clr-primary); font-weight: 600; font-size: 0.9rem; }
+.sim-view { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+.sim-view-bar { display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 0.75rem; background: var(--clr-surface); border-bottom: 1px solid var(--clr-border); }
+.sim-view-bar span { font-weight: 700; color: var(--clr-heading); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sim-view-bar .btn { flex: none; }
+.sim-view iframe { flex: 1; min-height: 0; width: 100%; border: none; display: block; }

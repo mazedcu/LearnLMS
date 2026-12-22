@@ -18,6 +18,7 @@ const InstructorDashboard = lazy(() => import('./pages/dashboard/InstructorDashb
 const AdminDashboard      = lazy(() => import('./pages/dashboard/AdminDashboard'));
 const ManagerDashboard    = lazy(() => import('./pages/dashboard/ManagerDashboard'));
 const CertVerify          = lazy(() => import('./pages/CertVerify'));
+const SimulationsPage     = lazy(() => import('./pages/SimulationsPage'));
 const CourseBuilder       = lazy(() => import('./pages/CourseBuilder'));
 const CourseAnalytics     = lazy(() => import('./pages/dashboard/CourseAnalytics'));
 const Unauthorized        = lazy(() => import('./pages/Unauthorized'));
@@ -39,6 +40,8 @@ export default function App() {
             <Suspense fallback={<PageFallback />}>
               <Routes>
               <Route path="/" element={<AppStart><HomePage /></AppStart>} />
+              <Route path="/simulations" element={<SimulationsPage />} />
+              <Route path="/simulations/:id" element={<SimulationsPage />} />
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />
               <Route path="/courses/:slug" element={<CourseDetail />} />

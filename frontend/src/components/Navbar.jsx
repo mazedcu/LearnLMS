@@ -51,6 +51,7 @@ export default function Navbar() {
 
         <div className={`navbar-nav${menuOpen ? ' open' : ''}`} onClick={() => setMenuOpen(false)}>
           <Link to="/" className={`nav-link ${isActive('/')}`}>Courses</Link>
+          <Link to="/simulations" className={`nav-link ${isActive('/simulations')}`}>Simulations</Link>
           {hasApp && (
             <button type="button" className="nav-link" onClick={openGetApp} style={{ background: 'none', border: 'none', font: 'inherit', cursor: 'pointer' }}>
               <Smartphone size={16} style={{ verticalAlign: 'middle', marginRight: '0.25rem' }} />
